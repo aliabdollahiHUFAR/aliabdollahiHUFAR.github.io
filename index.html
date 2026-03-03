@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>گزارش تحلیلی–بصری گفت‌وگو: «کدام پادشاهی، کدام جمهوری؟»</title>
+
+  <!-- Persian Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg0:#070A12;
+      --bg1:#0A1020;
+      --card:rgba(255,255,255,.06);
+      --card2:rgba(255,255,255,.08);
+      --stroke:rgba(255,255,255,.10);
+      --stroke2:rgba(255,255,255,.14);
+      --text:#EAF0FF;
+      --muted:rgba(234,240,255,.74);
+      --muted2:rgba(234,240,255,.60);
+      --muted3:rgba(234,240,255,.45);
+      --navy:#0B1B3B;
+      --orange:#FF7A18;
+      --orange2:#FFB36A;
+      --teal:#5FE1FF;
+      --red:#FF4D6D;
+      --green:#39D98A;
+      --yellow:#FFD166;
+
+      --shadow: 0 24px 70px rgba(0,0,0,.45);
+      --shadow2: 0 10px 26px rgba(0,0,0,.35);
+      --r16:16px;
+      --r22:22px;
+      --r28:28px;
+
+      --max: 1200px;
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: "Vazirmatn", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 85% 10%, rgba(255,122,24,.18), transparent 55%),
+        radial-gradient(900px 600px at 15% 18%, rgba(95,225,255,.14), transparent 55%),
+        radial-gradient(900px 600px at 50% 95%, rgba(11,27,59,.55), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      overflow-x:hidden;
+    }
+
+    a{color:inherit}
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:28px 18px 80px;
+    }
+
+    /* Top glow frame */
+    .frame{
+      position:relative;
+      border:1px solid var(--stroke);
+      border-radius:var(--r28);
+      background:linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .frame::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(900px 500px at 80% 0%, rgba(255,122,24,.26), transparent 55%),
+        radial-gradient(650px 420px at 10% 10%, rgba(95,225,255,.22), transparent 55%);
+      filter:blur(18px);
+      opacity:.85;
+      pointer-events:none;
+    }
+    .frame > *{position:relative; z-index:1}
+
+    /* Header */
+    header{
+      padding:28px 24px 10px;
+      border-bottom:1px solid var(--stroke);
+    }
+    .badgeRow{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .badges{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 10px;
+      border:1px solid var(--stroke);
+      border-radius:999px;
+      background:rgba(255,255,255,.04);
+      color:var(--muted);
+      font-size:13px;
+      letter-spacing:.2px;
+      backdrop-filter: blur(10px);
+    }
+    .badge b{color:var(--text); font-weight:600}
+    .badge .dot{
+      width:8px; height:8px; border-radius:999px;
+      background:linear-gradient(180deg, var(--orange), var(--orange2));
+      box-shadow: 0 0 0 3px rgba(255,122,24,.15);
+    }
+    .titleRow{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      margin-top:14px;
+      align-items:start;
+    }
+    @media (max-width: 880px){
+      .titleRow{grid-template-columns:1fr}
+    }
+    h1{
+      margin:0;
+      font-size:28px;
+      line-height:1.35;
+      letter-spacing:-.2px;
+    }
+    .subtitle{
+      margin-top:10px;
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.8;
+    }
+    .metaBox{
+      border:1px solid var(--stroke);
+      border-radius:var(--r22);
+      background:rgba(255,255,255,.04);
+      padding:14px 14px;
+      box-shadow:var(--shadow2);
+    }
+    .metaGrid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:10px;
+    }
+    @media (max-width: 520px){
+      .metaGrid{grid-template-columns:1fr}
+    }
+    .metaItem{
+      border:1px solid var(--stroke);
+      border-radius:14px;
+      padding:10px 10px;
+      background:rgba(0,0,0,.10);
+    }
+    .metaK{
+      font-size:12px;
+      color:var(--muted3);
+      margin-bottom:6px;
+    }
+    .metaV{
+      font-size:14px;
+      color:var(--text);
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+    .metaV code{
+      font-family:var(--mono);
+      font-size:12px;
+      color:rgba(234,240,255,.82);
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--stroke);
+      padding:2px 6px;
+      border-radius:999px;
+    }
+
+    /* Sections */
+    section{
+      padding:22px 24px;
+    }
+    .sectionTitle{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      margin-bottom:14px;
+    }
+    .sectionTitle h2{
+      margin:0;
+      font-size:18px;
+      letter-spacing:-.2px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .sectionTitle p{
+      margin:0;
+      color:var(--muted2);
+      font-size:13px;
+    }
+    .icon{
+      width:18px; height:18px;
+      opacity:.95;
+      display:inline-block;
+      vertical-align:middle;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:12px;
+    }
+    .card{
+      border:1px solid var(--stroke);
+      border-radius:var(--r22);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.035));
+      box-shadow:var(--shadow2);
+      padding:14px 14px;
+      overflow:hidden;
+      position:relative;
+      backdrop-filter: blur(10px);
+    }
+    .card::after{
+      content:"";
+      position:absolute;
+      inset:auto -20px -40px auto;
+      width:180px; height:180px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,122,24,.18), transparent 58%);
+      filter:blur(12px);
+      transform:rotate(10deg);
+      opacity:.6;
+      pointer-events:none;
+    }
+    .card:hover{
+      transform: translateY(-2px);
+      border-color:var(--stroke2);
+      transition: transform .18s ease, border-color .18s ease;
+    }
+    .card h3{
+      margin:0 0 10px;
+      font-size:14px;
+      color:var(--muted);
+      font-weight:600;
+      letter-spacing:.1px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+    }
+    .card .value{
+      font-size:16px;
+      font-weight:700;
+      line-height:1.6;
+      margin:2px 0 0;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      border-radius:999px;
+      padding:6px 10px;
+      border:1px solid var(--stroke);
+      background:rgba(0,0,0,.12);
+      color:var(--muted);
+      font-size:12px;
+    }
+    .pill .miniDot{
+      width:8px;height:8px;border-radius:999px;
+      background:linear-gradient(180deg, var(--teal), rgba(95,225,255,.25));
+      box-shadow:0 0 0 3px rgba(95,225,255,.12);
+    }
+
+    .kpi .card{min-height:104px}
+    .kpi .card:nth-child(3)::after{background:radial-gradient(circle at 30% 30%, rgba(95,225,255,.18), transparent 60%)}
+    .kpi .card:nth-child(6)::after{background:radial-gradient(circle at 30% 30%, rgba(255,77,109,.18), transparent 60%)}
+
+    .kpi .span-4{grid-column: span 4}
+    .kpi .span-6{grid-column: span 6}
+    .kpi .span-12{grid-column: span 12}
+    @media (max-width: 980px){
+      .kpi .span-4{grid-column: span 6}
+    }
+    @media (max-width: 640px){
+      .kpi .span-4, .kpi .span-6{grid-column: span 12}
+    }
+
+    /* Quote */
+    .quote{
+      border:1px solid var(--stroke);
+      border-radius:var(--r22);
+      background: rgba(0,0,0,.18);
+      padding:14px 14px;
+      position:relative;
+      overflow:hidden;
+    }
+    .quote::before{
+      content:"“";
+      position:absolute;
+      top:-10px;
+      right:12px;
+      font-size:78px;
+      color:rgba(255,255,255,.10);
+      font-weight:800;
+      line-height:1;
+      pointer-events:none;
+    }
+    .quote p{
+      margin:0;
+      color:var(--text);
+      font-size:14px;
+      line-height:2.0;
+    }
+    .quote .who{
+      margin-top:10px;
+      color:var(--muted3);
+      font-size:12px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    .who .tag{
+      border:1px solid var(--stroke);
+      background:rgba(255,255,255,.05);
+      padding:4px 8px;
+      border-radius:999px;
+      color:var(--muted);
+    }
+
+    /* Lists */
+    ul.clean{
+      margin:0;
+      padding:0 18px 0 0;
+      list-style: none;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+    }
+    ul.clean li{
+      position:relative;
+      padding-right:18px;
+      color:var(--muted);
+      line-height:1.95;
+      font-size:14px;
+    }
+    ul.clean li::before{
+      content:"";
+      position:absolute;
+      right:0;
+      top:.78em;
+      width:9px;
+      height:9px;
+      border-radius:3px;
+      background:linear-gradient(180deg, var(--orange), var(--orange2));
+      box-shadow: 0 0 0 3px rgba(255,122,24,.12);
+    }
+    .hl{color:var(--text); font-weight:700}
+    .warn{color:rgba(255,77,109,.95); font-weight:800}
+    .good{color:rgba(57,217,138,.95); font-weight:800}
+    .note{color:var(--muted2)}
+    .small{font-size:12px; color:var(--muted3); line-height:1.8}
+
+    /* Timeline */
+    .timeline{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .tItem{
+      border:1px solid var(--stroke);
+      border-radius:var(--r22);
+      background:rgba(255,255,255,.04);
+      padding:14px;
+      display:grid;
+      grid-template-columns: 120px 1fr;
+      gap:14px;
+      align-items:start;
+      position:relative;
+      overflow:hidden;
+    }
+    @media (max-width: 700px){
+      .tItem{grid-template-columns: 1fr}
+    }
+    .tItem::after{
+      content:"";
+      position:absolute;
+      inset:-1px auto -1px -1px;
+      width:6px;
+      background:linear-gradient(180deg, rgba(255,122,24,.9), rgba(95,225,255,.6));
+      opacity:.75;
+    }
+    .tWhen{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    .tLabel{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      width:max-content;
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--stroke);
+      background:rgba(0,0,0,.12);
+      font-size:12px;
+      color:var(--muted);
+    }
+    .tLabel .circle{
+      width:10px; height:10px; border-radius:999px;
+      background:linear-gradient(180deg, var(--teal), rgba(95,225,255,.25));
+      box-shadow: 0 0 0 3px rgba(95,225,255,.12);
+    }
+    .tTitle{
+      font-size:15px;
+      font-weight:800;
+      margin:0;
+      line-height:1.6;
+    }
+    .tDesc{
+      margin:8px 0 0;
+      color:var(--muted);
+      line-height:1.95;
+      font-size:14px;
+    }
+    .tItem.tension::after{background:linear-gradient(180deg, rgba(255,77,109,.95), rgba(255,122,24,.65))}
+    .tItem.tension .tLabel .circle{background:linear-gradient(180deg, var(--red), rgba(255,77,109,.25)); box-shadow:0 0 0 3px rgba(255,77,109,.12)}
+    .tItem.turn::after{background:linear-gradient(180deg, rgba(255,209,102,.95), rgba(95,225,255,.55))}
+    .tItem.turn .tLabel .circle{background:linear-gradient(180deg, var(--yellow), rgba(255,209,102,.25)); box-shadow:0 0 0 3px rgba(255,209,102,.12)}
+
+    /* Character cards */
+    .person{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+    }
+    .personTop{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .pName{
+      display:flex; align-items:center; gap:10px;
+      font-weight:900;
+      font-size:16px;
+      margin:0;
+    }
+    .avatar{
+      width:36px;height:36px;border-radius:14px;
+      border:1px solid var(--stroke);
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255,122,24,.35), transparent 55%),
+        radial-gradient(circle at 70% 70%, rgba(95,225,255,.28), transparent 55%),
+        rgba(255,255,255,.04);
+      box-shadow:var(--shadow2);
+      display:flex;align-items:center;justify-content:center;
+    }
+    .avatar svg{opacity:.95}
+    .pRole{
+      color:var(--muted);
+      font-size:13px;
+      margin-top:6px;
+      line-height:1.8;
+    }
+    .chips{
+      display:flex; gap:8px; flex-wrap:wrap; align-items:center;
+      margin-top:10px;
+    }
+    .chip{
+      font-size:12px;
+      color:var(--muted);
+      border:1px solid var(--stroke);
+      background:rgba(0,0,0,.12);
+      padding:6px 10px;
+      border-radius:999px;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+    }
+    .chip i{
+      width:8px; height:8px; border-radius:999px;
+      background:linear-gradient(180deg, var(--orange), var(--orange2));
+      box-shadow: 0 0 0 3px rgba(255,122,24,.10);
+      display:inline-block;
+    }
+
+    /* Subtext */
+    .subgrid .span-6{grid-column: span 6}
+    .subgrid .span-12{grid-column: span 12}
+    @media (max-width: 900px){
+      .subgrid .span-6{grid-column: span 12}
+    }
+
+    /* Footer */
+    footer{
+      padding:20px 24px 26px;
+      border-top:1px solid var(--stroke);
+      color:var(--muted3);
+      font-size:12px;
+      line-height:1.9;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .footLeft{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+    .footPill{
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--stroke);
+      background:rgba(255,255,255,.04);
+      color:var(--muted);
+    }
+
+    /* Reveal */
+    .reveal{opacity:0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease;}
+    .reveal.show{opacity:1; transform:none;}
+    @media (prefers-reduced-motion: reduce){
+      .reveal{opacity:1; transform:none; transition:none;}
+      .card:hover{transform:none}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="frame">
+
+      <!-- 1) Header -->
+      <header class="reveal">
+        <div class="badgeRow">
+          <div class="badges">
+            <span class="badge"><span class="dot"></span><b>گزارش تحلیلی–بصری</b> / مبتنی بر ترنسکریپت ارائه‌شده</span>
+            <span class="badge">سبک طراحی: <b>Apple / Notion / Linear</b></span>
+            <span class="badge">تم رنگ: <b>نارنجی / سورمه‌ای</b></span>
+          </div>
+          <span class="badge"><b>وضعیت داده‌ها:</b> تاریخ/مدت ویدئو در متن <b>نامشخص</b></span>
+        </div>
+
+        <div class="titleRow">
+          <div>
+            <h1>«کدام پادشاهی، کدام جمهوری؟» — مناقشه‌ی گذار، رهبری، و مسئله‌ی مداخله خارجی</h1>
+            <div class="subtitle">
+              این گزارش، گفت‌وگوی میان <span class="hl">محمد فاضلی</span> (میزبان) و <span class="hl">سجاد فتاحی</span> (مهمان) را بازخوانی می‌کند؛ گفت‌وگویی که حول سه محور می‌چرخد:
+              <span class="hl">هویت جنبش/انقلاب ملی</span>، <span class="hl">معماری دوره گذار</span>، و <span class="warn">مداخله/تهاجم خارجی</span> به عنوان «ابزار کاهش توان سرکوب».
+            </div>
+          </div>
+
+          <aside class="metaBox">
+            <div class="metaGrid">
+              <div class="metaItem">
+                <div class="metaK">عنوان ویدئو (از متن/ارجاع)</div>
+                <div class="metaV">کدام پادشاهی، کدام جمهوری؟ <code>نقل‌شده</code></div>
+              </div>
+              <div class="metaItem">
+                <div class="metaK">مهمان / مهمانان</div>
+                <div class="metaV">سجاد فتاحی <code>حاضر</code></div>
+              </div>
+              <div class="metaItem">
+                <div class="metaK">میزبان</div>
+                <div class="metaV">محمد فاضلی <code>حاضر</code></div>
+              </div>
+              <div class="metaItem">
+                <div class="metaK">کانال منتشرکننده</div>
+                <div class="metaV">نامشخص در متن (اشاره به «ایران‌تاک» / «ایران ما…») <code>نامشخص</code></div>
+              </div>
+              <div class="metaItem">
+                <div class="metaK">تاریخ ضبط/انتشار</div>
+                <div class="metaV">نامشخص در متن <code>نامشخص</code></div>
+              </div>
+              <div class="metaItem">
+                <div class="metaK">مدت زمان ویدئو</div>
+                <div class="metaV">نامشخص در متن <code>نامشخص</code></div>
+              </div>
+            </div>
+            <div style="margin-top:10px" class="small">
+              نکته: در متن، به «دی‌ماه» و «رخدادهای ۱۸ و ۱۹» اشاره می‌شود، اما زمان دقیق ویدئو/انتشار مشخص نشده است.
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <!-- 2) Executive Summary -->
+      <section class="reveal">
+        <div class="sectionTitle">
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M4 7.5C4 6.12 5.12 5 6.5 5h11C18.88 5 20 6.12 20 7.5v9c0 1.38-1.12 2.5-2.5 2.5h-11C5.12 19 4 17.88 4 16.5v-9Z" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <path d="M7 9h10M7 12h7M7 15h9" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            خلاصه اجرایی
+          </h2>
+          <p>عصاره تحلیلی (نه بازنویسی) — 5 تا 7 خط</p>
+        </div>
+
+        <div class="card">
+          <div class="quote">
+            <p>
+              گفت‌وگو از «نزاع نام‌ها» (جمهوری/پادشاهی) عبور می‌کند و به «نزاع سازوکارها» می‌رسد: اینکه <span class="hl">گذار</span> چگونه باید مدیریت شود تا هم <span class="hl">اقتدار بازتولید نشود</span> و هم <span class="warn">هزینه‌های فروپاشی/سرکوب</span> کاهش یابد.
+              مهمان استدلال می‌کند که بدنه‌ی معترض <span class="hl">متکثر</span> است و «رهبر هماهنگ‌کننده» (رضا پهلوی) در این روایت، نه به‌مثابه تحمیل شکل حکومت، بلکه به‌مثابه <span class="hl">کانون هماهنگی دوره گذار</span> تعریف می‌شود.
+              نقطه‌ی انفجاری بحث، جایی است که فتاحی «کاهش توان و اراده سرکوب» را <span class="warn">بدون مداخله/فشار خارجی</span> ناممکن می‌خواند و حتی از حمایت از «تهاجم برای فشار» سخن می‌گوید؛ در برابر، میزبان با پرهیز از صفر/یک‌سازی، بر <span class="hl">ریسک‌های ویرانگر جنگ و مسئله پاسخگویی پس از حمله</span> مکث می‌کند.
+              در زیرمتن، دو ترس هم‌زمان جریان دارد: ترس از «تکرار استبداد» و ترس از «تداوم فروپاشیِ تدریجی کشور». منازعه اصلی، در عمل بر سر <span class="hl">مرکز ثقل سیاست‌ورزی</span> است: «ارزش‌محوری» یا «موقعیت‌محوری»؛ «سیاستِ نقد بیرونی» یا «سیاستِ ورود و اصلاح سازوکار».
+            </p>
+            <div class="who">
+              <span class="tag">خلاصه‌ساز تحلیلی</span>
+              <span>متکی به چندین فراز کلیدی: «نه جمهوری نه پادشاهی»، «راهکارنما»، «تهاجم برای کاهش توان سرکوب»، «طراحی دوره گذار»</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3) Key Insights -->
+      <section class="reveal">
+        <div class="sectionTitle">
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.75l2.44 6.3 6.73.35-5.2 4.22 1.8 6.52L12 16.9 6.23 20.14l1.8-6.52-5.2-4.22 6.73-.35L12 2.75Z" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            </svg>
+            نکات کلیدی
+          </h2>
+          <p>هر نکته در یک کارت مستقل — با برجسته‌سازی مفاهیم</p>
+        </div>
+
+        <div class="grid kpi">
+          <div class="card span-4">
+            <h3>1) صورت‌بندی «جنبش متکثر» <span class="pill"><span class="miniDot"></span>چارچوب‌سازی</span></h3>
+            <div class="value">
+              بدنه‌ی معترض به‌عنوان <span class="hl">ائتلاف چندصدایی</span> تعریف می‌شود؛ بنابراین «برچسب سلطنت/جمهوری» برای کل جنبش، <span class="warn">کاهش‌دهنده مشروعیت اجتماعی</span> تلقی می‌شود.
+            </div>
+          </div>
+
+          <div class="card span-4">
+            <h3>2) «نه جمهوری، نه پادشاهی» به‌مثابه تاکتیک انسجام <span class="pill"><span class="miniDot"></span>ائتلاف‌سازی</span></h3>
+            <div class="value">
+              تاکید بر تعلیقِ بحث شکل حکومت تا <span class="hl">فرآیند دموکراتیک</span>، کارکردی برای نگه‌داشتن طیف‌ها در یک مسیر مشترک دارد.
+            </div>
+          </div>
+
+          <div class="card span-4">
+            <h3>3) نقد «راهکارنما» و دفاع از «راهکارِ موجود» <span class="pill"><span class="miniDot"></span>جدال مفهومی</span></h3>
+            <div class="value">
+              واژه «راهکارنما» در روایت فتاحی، <span class="warn">برچسب ارزشی برای حذف گزینه</span> است؛ اگر گزینه بهتر دارید «روی میز» بگذارید.
+            </div>
+          </div>
+
+          <div class="card span-6">
+            <h3>4) کانون واقعی نزاع: «کاهش توان سرکوب» <span class="pill"><span class="miniDot"></span>مسئله سخت</span></h3>
+            <div class="value">
+              ادعای مرکزی فتاحی: تا وقتی نظام <span class="hl">اراده + ابزار سرکوب</span> دارد، گذار داخلی شکست می‌خورد؛ پس باید با <span class="warn">نیروی متوازن‌کننده خارجی</span> موازنه ساخت.
+            </div>
+          </div>
+
+          <div class="card span-6">
+            <h3>5) طراحی دوره گذار: میدان کم‌هزینه‌سازی <span class="pill"><span class="miniDot"></span>مهندسی نهادی</span></h3>
+            <div class="value">
+              گفت‌وگو بارها بر <span class="hl">معماری حکمرانی گذار</span> تاکید می‌کند: زمان‌بندی رفراندوم، توازن قوا، شایسته‌سالاری، سازوکارهای ضداقتدار.
+            </div>
+          </div>
+
+          <div class="card span-12">
+            <h3>6) گره اخلاق–استراتژی: جنگ/تهاجم و پاسخگویی پس از آن <span class="pill"><span class="miniDot"></span>ریسک سیستمیک</span></h3>
+            <div class="value">
+              میزبان هشدار می‌دهد که «تهاجم» می‌تواند <span class="warn">زیرساخت و عاملیت ملی</span> را نابود کند و قدرت پس از حمله ممکن است به جای ملت، به «آورنده» پاسخگو باشد؛ فتاحی در پاسخ، مسئله را «صفحه شطرنج واقعیت» می‌خواند و می‌گوید باید هزینه‌ها را مدیریت کرد چون گزینه دیگری روی میز نیست.
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="quote">
+          <p>
+            نمونه‌ نقل‌قول‌های شاخص (کوتاه و محدود):
+            <span class="hl">«مسئله ما فعلاً نه جمهوریه نه پادشاهی»</span> /
+            <span class="hl">«این حرکت یک حرکت متکسر ملیه»</span> /
+            <span class="warn">«از تهاجم خارجی… برای کاهش توان و اراده سرکوب حمایت می‌کنم»</span> /
+            <span class="hl">«بیایید درباره طراحی نظام حکمرانی دوره گذار صحبت کنیم»</span>.
+          </p>
+          <div class="who">
+            <span class="tag">یادداشت روش‌شناسی</span>
+            <span>نقل‌قول‌ها از متن شما استخراج شده‌اند و برای رعایت محدودیت، کوتاه نگه داشته شده‌اند.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4) Timeline -->
+      <section class="reveal">
+        <div class="sectionTitle">
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M7 2.5v3M17 2.5v3" stroke="rgba(255,255,255,.7)" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M4.5 7.5h15" stroke="rgba(255,255,255,.5)" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M6.5 5.5h11c1.38 0 2.5 1.12 2.5 2.5v11c0 1.38-1.12 2.5-2.5 2.5h-11C5.12 21 4 19.88 4 18.5v-11C4 6.62 5.12 5.5 6.5 5.5Z" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <path d="M8 11h4M8 15h8" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            تایم‌لاین موضوعات
+          </h2>
+          <p>به‌دلیل نبود تایم‌کد دقیق در متن، تایم‌لاین موضوعی (مرحله‌ای) ارائه می‌شود.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="tItem">
+            <div class="tWhen">
+              <span class="tLabel"><span class="circle"></span>مرحله ۱</span>
+              <p class="tTitle">بازتعریف مسئله: از «شکل حکومت» به «پاسخگویی و مهار قدرت»</p>
+            </div>
+            <div>
+              <p class="tDesc">
+                گفت‌وگو با این پیش‌فرض شروع می‌شود که «جوهره حکومت مدرن پاسخگویی» است و تفاوت اصلی، میان <span class="hl">حکومت خودسر</span> و <span class="hl">حکومت مهارشده</span> است؛ نه صرفاً نام جمهوری/پادشاهی.
+              </p>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tWhen">
+              <span class="tLabel"><span class="circle"></span>مرحله ۲</span>
+              <p class="tTitle">چارچوب‌سازی جنبش: «متکثر» + «رهبر هماهنگ‌کننده»</p>
+            </div>
+            <div>
+              <p class="tDesc">
+                فتاحی تاکید می‌کند که حمایت از پهلوی الزاماً به معنای «پادشاهی‌خواهی» نیست و «نه جمهوری نه پادشاهی» را ابزارِ نگه‌داشتن ائتلاف می‌داند.
+              </p>
+            </div>
+          </div>
+
+          <div class="tItem tension">
+            <div class="tWhen">
+              <span class="tLabel"><span class="circle"></span>نقطه تنش</span>
+              <p class="tTitle">«فراخوان/خشونت» و نسبت رهبری با هزینه جان</p>
+            </div>
+            <div>
+              <p class="tDesc">
+                بحث به اینجا می‌رسد که آیا دعوت به خیابان/شب/گرفتن مراکز، «امکان توجیه سرکوب» را بالا می‌برد یا نه؛ و آیا چنین نقدی، به شکل پنهان <span class="warn">مسئولیت را به قربانی نزدیک می‌کند</span>.
+              </p>
+            </div>
+          </div>
+
+          <div class="tItem turn">
+            <div class="tWhen">
+              <span class="tLabel"><span class="circle"></span>چرخش مهم</span>
+              <p class="tTitle">پیشنهاد مشترک: «تعویق رفراندوم» و مهندسی دوره گذار</p>
+            </div>
+            <div>
+              <p class="tDesc">
+                هر دو طرف بر خطر «رفراندوم فوری» تاکید می‌کنند: نیاز به زمان برای شکل‌گیری احزاب، گفت‌وگوی اجتماعی و جلوگیری از تکرار خطای تاریخی «گزینه‌سازی تک‌گزینه‌ای».
+              </p>
+            </div>
+          </div>
+
+          <div class="tItem tension">
+            <div class="tWhen">
+              <span class="tLabel"><span class="circle"></span>نقطه تنش</span>
+              <p class="tTitle">مداخله/تهاجم خارجی: ابزارِ کاهش سرکوب یا ریسکِ نابودی زیرساخت؟</p>
+            </div>
+            <div>
+              <p class="tDesc">
+                فتاحی صریحاً از «تهاجم برای فشار» دفاع می‌کند تا توان سرکوب کاهش یابد؛ میزبان با مثال‌ها و سناریوها یادآوری می‌کند که تهاجم می‌تواند <span class="warn">عاملیت ملی و پاسخگویی پساجنگ</span> را مختل کند.
+              </p>
+            </div>
+          </div>
+
+          <div class="tItem">
+            <div class="tWhen">
+              <span class="tLabel"><span class="circle"></span>مرحله پایانی</span>
+              <p class="tTitle">جمع‌بندی: گفت‌وگو به‌مثابه سیاستِ کاهش خطر</p>
+            </div>
+            <div>
+              <p class="tDesc">
+                میزبان پروژه رسانه‌ای را «افزایش ظرفیت همزیستی» می‌خواند؛ فتاحی جمع‌بندی را به سمت «ناگزیر بودن گذار» و «کاهش هزینه‌ها با طراحی» هدایت می‌کند.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5) Character Analysis -->
+      <section class="reveal">
+        <div class="sectionTitle">
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M12 12a4.2 4.2 0 1 0 0-8.4A4.2 4.2 0 0 0 12 12Z" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <path d="M4.5 21c1.5-4.8 4.6-7.2 7.5-7.2S18.5 16.2 19.5 21" stroke="rgba(255,255,255,.6)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            تحلیل کاراکتر افراد گفت‌وگو
+          </h2>
+          <p>تحلیلی (نقش/مدل اندیشه/نحوه استدلال/لحن) — نه صرفاً توصیفی</p>
+        </div>
+
+        <div class="grid">
+          <div class="card" style="grid-column: span 4;">
+            <div class="person">
+              <div class="personTop">
+                <div style="display:flex; align-items:flex-start; gap:12px;">
+                  <div class="avatar" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M4 6.5h16M6.5 11.5h11M8.5 16.5h7" stroke="rgba(255,255,255,.75)" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="pName">محمد فاضلی</p>
+                    <div class="pRole">
+                      <span class="hl">نقش:</span> میزبان/چارچوب‌گذار گفتگو + کنترل تنش + اتصال به سنت «گفتگو برای همزیستی».
+                    </div>
+                  </div>
+                </div>
+                <span class="pill"><span class="miniDot"></span>مدل: گفتگومحور</span>
+              </div>
+
+              <div class="chips">
+                <span class="chip"><i></i>استدلال: سناریومحور</span>
+                <span class="chip"><i></i>لنز: پاسخگویی/ریسک</span>
+                <span class="chip"><i></i>لحن: آرامِ پرسشگر</span>
+              </div>
+
+              <div style="margin-top:10px" class="quote">
+                <p>«تهاجم تصمیم‌گیرش ما نیستیم… اما مسئله پاسخگوییِ فردای تهاجم مهم است.»</p>
+                <div class="who">
+                  <span class="tag">نقل‌قول کوتاه</span>
+                  <span>نمونه‌ای از تمرکز او بر ریسک‌های ساختاری و آینده‌پژوهیِ پیامد.</span>
+                </div>
+              </div>
+
+              <div class="small">
+                <span class="hl">نقطه قوت:</span> جلوگیری از سقوط بحث به «دوگانه اخلاقی/احساسی» و نگه‌داشتن آن در سطح «طراحی و پیامد».<br/>
+                <span class="warn">نقطه آسیب‌پذیر:</span> وقتی طرف مقابل «ناگزیر بودن گزینه» را مفروض می‌گیرد، ابزار میزبان برای رد آن عمدتاً «هشدار پیامدی» می‌شود نه «راهکار جایگزین».
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="grid-column: span 4;">
+            <div class="person">
+              <div class="personTop">
+                <div style="display:flex; align-items:flex-start; gap:12px;">
+                  <div class="avatar" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M12 3v18M3 12h18" stroke="rgba(255,255,255,.75)" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="pName">سجاد فتاحی</p>
+                    <div class="pRole">
+                      <span class="hl">نقش:</span> مدافع «گذارِ موقعیت‌محور» + تبدیل نقدها به «مطالبه ورود و طراحی» + دفاع از پهلوی به‌مثابه «سرمایه ملی».
+                    </div>
+                  </div>
+                </div>
+                <span class="pill"><span class="miniDot"></span>مدل: پراگماتیکِ ساختارگرا</span>
+              </div>
+
+              <div class="chips">
+                <span class="chip"><i></i>استدلال: کمبود گزینه</span>
+                <span class="chip"><i></i>لنز: موازنه قوا</span>
+                <span class="chip"><i></i>لحن: هشداردهنده/قطعی</span>
+              </div>
+
+              <div style="margin-top:10px" class="quote">
+                <p>«اگر راهکار کم‌هزینه‌تر دارید، روی میز بگذارید… ما برای کاهش توان سرکوب به نیروی خارجی نیاز داریم.»</p>
+                <div class="who">
+                  <span class="tag">نقل‌قول کوتاه</span>
+                  <span>نمونه‌ای از تبدیل بحث به «سیاستِ امکان» به جای «سیاستِ ترجیح».</span>
+                </div>
+              </div>
+
+              <div class="small">
+                <span class="hl">نقطه قوت:</span> ساختن روایت منسجم «ائتلاف-گذار-طراحی»، و تبدیل نقدهای کلی به مطالبه «پیشنهاد ایجابی».<br/>
+                <span class="warn">نقطه آسیب‌پذیر:</span> عبور سریع از آستانه «مداخله» به «تهاجم» با اتکا به ضرورت؛ اینجا خطر «کم‌برآورد کردن عدم‌قطعیت جنگ» و «بیش‌برآورد کردن قابلیت کنترل پیامدها» دیده می‌شود.
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="grid-column: span 4;">
+            <div class="person">
+              <div class="personTop">
+                <div style="display:flex; align-items:flex-start; gap:12px;">
+                  <div class="avatar" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M7 7l10 10M17 7L7 17" stroke="rgba(255,255,255,.75)" stroke-width="1.6" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="pName">محمد مالجو</p>
+                    <div class="pRole">
+                      <span class="hl">نقش:</span> «غایبِ اثرگذار»؛ گفتگو عملاً پاسخی است به چارچوب او درباره «راه‌حل نبودن پهلوی»، «دفترچه اضطرار»، و «زمین خشونت».
+                    </div>
+                  </div>
+                </div>
+                <span class="pill"><span class="miniDot"></span>مدل: نقد استراتژی خشونت</span>
+              </div>
+
+              <div class="chips">
+                <span class="chip"><i></i>پرسش محوری: هزینه خشونت</span>
+                <span class="chip"><i></i>لنز: مزیت نسبی سرکوب</span>
+                <span class="chip"><i></i>لحن (بازنمایی‌شده): انتقادی</span>
+              </div>
+
+              <div style="margin-top:10px" class="quote">
+                <p>«چرا مردم را به زمین بازی خشونتی دعوت می‌کنید که می‌دانید او دست بالا را دارد؟»</p>
+                <div class="who">
+                  <span class="tag">نقل‌قول بازنمایی‌شده</span>
+                  <span>این جمله در متن، به‌عنوان محور نقد مالجو روایت می‌شود.</span>
+                </div>
+              </div>
+
+              <div class="small">
+                <span class="hl">نقش ساختاری در متن:</span> «آنتاگونیست تحلیلی» که باعث می‌شود فتاحی ناچار شود تعریف‌ها (جنبش متکثر/رهبر هماهنگ‌کننده/راهکارنما) را دقیق کند.<br/>
+                <span class="warn">محدودیت گزارش:</span> چون متن کامل گفت‌وگوی مالجو اینجا نیست، این بخش فقط بر بازنمایی آن در همین ترنسکریپت تکیه دارد.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6) Subtext Analysis -->
+      <section class="reveal">
+        <div class="sectionTitle">
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M12 21s-7-4.5-7-10.2C5 7 7.6 4.7 10.6 5.1c.9.1 1.7.6 2.4 1.3.7-.7 1.5-1.2 2.4-1.3C18.4 4.7 21 7 21 10.8 21 16.5 12 21 12 21Z" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <path d="M8 12h8" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            تحلیل زیرمتن
+          </h2>
+          <p>پیام‌های غیرمستقیم، تنش پنهان، اهداف چارچوب‌سازی، و نقش رسانه</p>
+        </div>
+
+        <div class="grid subgrid">
+          <div class="card span-6">
+            <h3>زیرمتن ۱ — «حذف از بیرون» در برابر «اصلاح از درونِ ائتلاف»</h3>
+            <ul class="clean">
+              <li>فتاحی «نقد بیرونی» را نوعی <span class="warn">تضعیف سرمایه ملی</span> می‌داند و می‌گوید نقد باید با «پیشنهاد سازوکار» همراه شود.</li>
+              <li>در این زیرمتن، منتقدِ بیرون‌مانده به «تعلیق‌گرا» تبدیل می‌شود: کسی که گذار را می‌خواهد اما در لحظه سیاست‌ورزی نمی‌کند.</li>
+              <li>این چارچوب، به‌طور پنهان «هزینه سیاسیِ کنار ایستادن» را بالا می‌برد.</li>
+            </ul>
+          </div>
+
+          <div class="card span-6">
+            <h3>زیرمتن ۲ — «ترس» به‌عنوان نیروی محرکِ موضع‌گیری</h3>
+            <ul class="clean">
+              <li>فتاحی می‌کوشد ریشه مخالفت‌ها را در <span class="hl">ترس از خروجی دموکراتیک به نفع پهلوی</span> توضیح دهد.</li>
+              <li>میزبان، ترس را به «ریسک‌های واقعی جنگ/پاسخگویی/زیرساخت» وصل می‌کند و از اخلاقی‌کردن بحث می‌گریزد.</li>
+              <li>نتیجه: دو نوع ترس هم‌زمان وجود دارد—<span class="warn">ترس از اقتدار</span> و <span class="warn">ترس از ویرانی</span>—و گفتگو میدان مدیریت این دو ترس می‌شود.</li>
+            </ul>
+          </div>
+
+          <div class="card span-12">
+            <h3>زیرمتن ۳ — رسانه به‌مثابه «کارخانه مشروعیت»</h3>
+            <ul class="clean">
+              <li>میزبان با تاکید بر «ایران‌تاک» و کنار هم نشاندن طیف‌ها، برای رسانه نقش <span class="hl">ساخت ظرفیت همزیستی</span> می‌سازد.</li>
+              <li>هم‌زمان، فتاحی رسانه را ابزار «انتقال بحث از شعار به طراحی» می‌خواهد: از «جمهوری/پادشاهی» به «نهادهای گذار».</li>
+              <li>این زیرمتن نشان می‌دهد که دعوا فقط سیاسی نیست؛ دعوا بر سر <span class="hl">زبانِ مجاز گفتگو</span> و «سطح بحث» هم هست.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="quote">
+          <p>
+            یک کلیدواژه‌ی زیرمتنیِ پرقدرت در متن: «پامون روی زمین نیست / روی زمین سیاست نیستید» —
+            این جمله تلاش می‌کند رقیب را از موضع «واقع‌گرایی» خلع سلاح کند و او را به «ایده‌آلیسم بی‌برنامه» نسبت دهد.
+          </p>
+          <div class="who">
+            <span class="tag">تحلیل گفتمانی</span>
+            <span>کارکرد: تغییر جایگاه اخلاقی-اجتماعیِ نقد (از فضیلت به هزینه).</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7) Final Narrative & Judgment -->
+      <section class="reveal">
+        <div class="sectionTitle">
+          <h2>
+            <svg class="icon" viewBox="0 0 24 24" fill="none">
+              <path d="M6 20h12M8 17V8.5C8 6 9.5 4 12 4s4 2 4 4.5V17" stroke="rgba(255,255,255,.7)" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M10 12h4" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            روایت نهایی + قضاوت تحلیلی
+          </h2>
+          <p>جمع‌بندی سطح بالا — سنجش قوت/ضعف استدلال‌ها — تعیین چارچوب فکری گفتگو</p>
+        </div>
+
+        <div class="card">
+          <div class="quote">
+            <p>
+              این گفتگو در چارچوب «سیاستِ بحران» قرار می‌گیرد: جایی که تصمیم‌گیری نه بر پایه ایده‌آل، بلکه بر پایه <span class="hl">مدیریت ریسک‌های بزرگ</span> انجام می‌شود. فتاحی، با یک منطق موقعیت‌محور، می‌گوید وقتی «ابزار و اراده سرکوب» برقرار است، نسخه‌های کلاسیکِ تقویت جامعه/اصلاح تدریجی در عمل قفل می‌شوند؛ بنابراین باید <span class="warn">موازنه قوا</span> ساخت—even اگر ابزارش بیرونی باشد. نقطه قوت او، تبدیل نقد به مطالبه «طرح و مکانیزم» است: اگر می‌ترسید، بیایید طراحی ضداقتدار بدهید. اما نقطه ضعف او، جهشِ پرهزینه از «فشار/مداخله» به «تهاجم» است؛ جایی که عدم‌قطعیتِ جنگ، می‌تواند هر طراحی نهادی را از همان ابتدا بی‌اثر کند.
+              در سوی دیگر، فاضلی با حفظ لحن گفتگومدار، هشدار می‌دهد که جنگ «سناریوی قابل کنترل روی کاغذ» نیست و «پاسخگویی پساجنگ» می‌تواند دچار گسست شود. قوت او، نگه‌داشتن بحث روی پیامدها و سازوکارهای پاسخگویی است؛ ضعف او اینجاست که اگر رقیب «ناگزیر بودن» را مفروض بگیرد، رد آن بدون ارائه یک مسیر بدیلِ عملی، دشوار می‌شود.
+              نتیجه تحلیلی: گفتگو به جای حل نهایی مناقشه، یک معیار روشن می‌سازد—<span class="hl">هر ائتلاف گذار باید همزمان دو چیز را ارائه کند:</span> (۱) سازوکار کاهش توان سرکوب، و (۲) معماری ضداقتدار برای روز بعد. هر جایی که یکی از این دو خالی بماند، ترسِ طرف مقابل «از سطح احساس» به «سطح عقلانیت سیاسی» ارتقا پیدا می‌کند.
+            </p>
+            <div class="who">
+              <span class="tag">قضاوت تحلیلی</span>
+              <span>برآمده از جدال «ضرورت» (فتاحی) در برابر «عدم‌قطعیت و پیامد» (فاضلی)</span>
+            </div>
+          </div>
+
+          <div style="margin-top:14px" class="grid">
+            <div class="card" style="grid-column: span 6;">
+              <h3>نقاط قوت گفت‌وگو (سطح روایت و سیاست‌ورزی)</h3>
+              <ul class="clean">
+                <li>عبور از دوقطبی سطحی «جمهوری/پادشاهی» به بحث <span class="hl">طراحی دوره گذار</span>.</li>
+                <li>تثبیت اهمیت <span class="hl">زمان</span> و «تعویق رفراندوم» برای بلوغ حزبی و گفت‌وگو.</li>
+                <li>رسمیت دادن به «گفتگو» به‌عنوان ابزار کاهش گسل اجتماعی.</li>
+              </ul>
+            </div>
+
+            <div class="card" style="grid-column: span 6;">
+              <h3>نقاط ضعف/ابهام (جایی که بحث نیاز به داده/طرح دقیق دارد)</h3>
+              <ul class="clean">
+                <li>ادعای «تنها راه» بدون مدل دقیق از گزینه‌های میانی (فشار هدفمند، شکاف درون‌حاکمیت، ائتلاف‌های منطقه‌ای).</li>
+                <li>مرز عملی میان <span class="hl">مداخله</span> و <span class="warn">تهاجم</span> و معیارهای کنترل خسارت در متن شفاف نشده.</li>
+                <li>کلمه «سرمایه ملی» برای یک چهره سیاسی، نیازمند معیارهای سنجش و خط قرمزهای نهادی است تا به <span class="warn">مصونیت از نقد</span> تبدیل نشود.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="reveal">
+        <div class="footLeft">
+          <span class="footPill">RTL / Vazirmatn</span>
+          <span class="footPill">Card Layout + Glass UI</span>
+          <span class="footPill">بدون ساخت داده: تاریخ/مدت = نامشخص</span>
+        </div>
+        <div>
+          این گزارش صرفاً بر اساس ترنسکریپت ارسال‌شده تولید شده است؛ هر اطلاعات خارج از متن با برچسب «نامشخص» حذف/علامت‌گذاری شده.
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    // Subtle reveal on scroll (no external libs)
+    (function(){
+      const els = Array.from(document.querySelectorAll('.reveal'));
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){
+            e.target.classList.add('show');
+            io.unobserve(e.target);
+          }
+        });
+      }, {threshold: 0.12});
+      els.forEach(el=>io.observe(el));
+    })();
+  </script>
+</body>
+</html>
